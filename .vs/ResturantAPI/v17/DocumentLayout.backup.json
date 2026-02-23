@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\repos\\nauka\\backend\\ResturantAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{269C365F-654F-4B1F-891B-0D853BD85506}|ResturantAPI\\ResturantAPI.csproj|c:\\repos\\nauka\\backend\\resturantapi\\resturantapi\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{269C365F-654F-4B1F-891B-0D853BD85506}|ResturantAPI\\ResturantAPI.csproj|solutionrelative:resturantapi\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{269C365F-654F-4B1F-891B-0D853BD85506}|ResturantAPI\\ResturantAPI.csproj|c:\\repos\\nauka\\backend\\resturantapi\\resturantapi\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{269C365F-654F-4B1F-891B-0D853BD85506}|ResturantAPI\\ResturantAPI.csproj|solutionrelative:resturantapi\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{269C365F-654F-4B1F-891B-0D853BD85506}|ResturantAPI\\ResturantAPI.csproj|c:\\repos\\nauka\\backend\\resturantapi\\resturantapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{269C365F-654F-4B1F-891B-0D853BD85506}|ResturantAPI\\ResturantAPI.csproj|solutionrelative:resturantapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{269C365F-654F-4B1F-891B-0D853BD85506}|ResturantAPI\\ResturantAPI.csproj|c:\\repos\\nauka\\backend\\resturantapi\\resturantapi\\resturantapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{269C365F-654F-4B1F-891B-0D853BD85506}|ResturantAPI\\ResturantAPI.csproj|solutionrelative:resturantapi\\resturantapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "C:\\repos\\nauka\\backend\\ResturantAPI\\ResturantAPI\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "ResturantAPI\\WeatherForecast.cs",
+              "ToolTip": "C:\\repos\\nauka\\backend\\ResturantAPI\\ResturantAPI\\WeatherForecast.cs",
+              "RelativeToolTip": "ResturantAPI\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T13:02:06.902Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\repos\\nauka\\backend\\ResturantAPI\\ResturantAPI\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "ResturantAPI\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\repos\\nauka\\backend\\ResturantAPI\\ResturantAPI\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "ResturantAPI\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABcAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T12:59:11.185Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\repos\\nauka\\backend\\ResturantAPI\\ResturantAPI\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "ResturantAPI\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\repos\\nauka\\backend\\ResturantAPI\\ResturantAPI\\Properties\\launchSettings.json",
+              "RelativeToolTip": "ResturantAPI\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABQAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-19T12:55:11.19Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ResturantAPI",
+              "DocumentMoniker": "C:\\repos\\nauka\\backend\\ResturantAPI\\ResturantAPI\\ResturantAPI.csproj",
+              "RelativeDocumentMoniker": "ResturantAPI\\ResturantAPI.csproj",
+              "ToolTip": "C:\\repos\\nauka\\backend\\ResturantAPI\\ResturantAPI\\ResturantAPI.csproj",
+              "RelativeToolTip": "ResturantAPI\\ResturantAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-19T12:54:50.926Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
